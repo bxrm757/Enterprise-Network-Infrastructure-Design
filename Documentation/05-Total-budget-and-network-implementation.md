@@ -137,28 +137,7 @@ The telecommunications closet connects to the central equipment room through an 
 
 This configuration maintains a consistent network distribution architecture across the three above-ground floors.
 
----
-
-## 5. Network Validation and Testing Plan
-
-Following installation, the proposed network would require validation to confirm connectivity, configuration accuracy, and infrastructure performance.
-
-Recommended testing procedures include:
-
-- **Cable Testing:** Verify Cat6 cable continuity, termination quality, and compliance with applicable cabling requirements.
-- **Fiber Connectivity:** Verify fiber-optic backbone connections and compatible transceiver operation.
-- **Switch Connectivity:** Confirm communication between managed access switches and the core switch.
-- **VLAN Configuration:** Verify that classroom devices are assigned to their intended VLANs.
-- **Inter-VLAN Routing:** Test authorized communication between network segments.
-- **Access Control:** Confirm that unauthorized traffic between VLANs is appropriately restricted.
-- **Firewall Connectivity:** Verify internet connectivity and the intended perimeter security policies.
-- **Server Connectivity:** Confirm that authorized devices can access required authentication and file services.
-
-These procedures represent proposed implementation and validation activities rather than completed deployment tests.
-
----
-
-## 6. Project Summary
+## 5. Project Summary
 
 The Maury High School network infrastructure project demonstrates the planning and design considerations involved in developing a scalable wired network for a multi-story educational facility.
 
