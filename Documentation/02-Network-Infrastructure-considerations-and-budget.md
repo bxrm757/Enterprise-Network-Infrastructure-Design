@@ -1,4 +1,4 @@
-# Network Infrastructure Budget
+# Network Infrastructure Considerations & Budget
 
 ## 1. Budget Overview
 
