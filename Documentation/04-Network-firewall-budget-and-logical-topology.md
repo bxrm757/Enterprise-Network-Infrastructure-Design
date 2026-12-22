@@ -234,3 +234,4 @@ The proposed segmentation model supports the principle of least privilege by all
 The **estimated firewall hardware budget is $2,944.50**, excluding additional licensing, installation, and other applicable expenses.
 
 This section demonstrates the application of network security architecture, VLAN segmentation, IP addressing, Layer 3 routing, firewall placement, and security equipment budgeting.
+![Logical Topology](../Screenshots/01-Logical-Topology.png)
