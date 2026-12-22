@@ -96,7 +96,7 @@ The following sections present the proposed network infrastructure for each floo
 Each floor-level diagram illustrates the placement of networking equipment, classroom connectivity, and supporting infrastructure.
 
 ### 4.1 Basement Floor
-
+![Basement Floor](../Screenshots/01-Basement-Floor.png)
 *A potentially unsafe link has been removed*
 
 The basement contains the central equipment room, which serves as the primary network distribution point for the building.
