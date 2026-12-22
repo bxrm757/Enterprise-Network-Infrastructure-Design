@@ -217,43 +217,7 @@ The budget does not include additional licensing, security subscriptions, suppor
 
 The exact Fortinet model and licensing requirements should be verified before final procurement.
 
----
-
-## 7. Firewall Selection Methodology
-
-Several considerations influenced the selection of the proposed firewall.
-
-### 7.1 Network Capacity
-
-The firewall was selected with the intention of supporting approximately 200–300 users across the school's network environment.
-
-The final hardware selection should be validated against expected concurrent connections, network traffic volume, and enabled security services.
-
-### 7.2 Perimeter Security
-
-The firewall was positioned between the ISP connection and the internal core switch to establish a centralized security boundary for external network traffic.
-
-### 7.3 Network Segmentation
-
-VLANs were incorporated to logically separate student, faculty, and server networks.
-
-This design supports the development of access control policies appropriate to each network segment.
-
-### 7.4 Access Control
-
-The proposed security model emphasizes least-privilege access between network segments.
-
-Traffic restrictions would be enforced through appropriately configured routing policies, access control lists, and firewall rules.
-
-### 7.5 Cost Considerations
-
-The firewall was included as a dedicated network security investment within the proposed infrastructure budget.
-
-Its estimated hardware cost of $2,944.50 will remain separate from other network infrastructure expenses until the final project budget is completed.
-
----
-
-## 8. Firewall Budget and Logical Topology Summary
+## 7. Firewall Budget and Logical Topology Summary
 
 The proposed firewall and logical network architecture were designed to support centralized connectivity, network segmentation, and controlled access to school resources.
 
