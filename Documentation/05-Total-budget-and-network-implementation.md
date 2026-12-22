@@ -126,7 +126,7 @@ A dedicated telecommunications closet contains managed switching equipment and s
 The managed switch supports 40 classroom Ethernet connections and communicates with the core network through an OM3 fiber-optic backbone.
 
 ### 4.4 Third Floor
-
+![Third Floor](../Screenshots/01-Third-Floor.png)
 *A potentially unsafe link has been removed*
 
 The third floor contains the final telecommunications closet within the proposed network infrastructure.
