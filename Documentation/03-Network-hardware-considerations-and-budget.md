@@ -1,4 +1,4 @@
-# Network Equipment Selection & Cost Analysis
+# Network Equipment Considerations & Budget
 
 ## 1. Equipment Budget Overview
 
