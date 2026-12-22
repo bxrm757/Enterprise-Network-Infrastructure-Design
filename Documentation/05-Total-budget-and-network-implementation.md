@@ -116,7 +116,7 @@ A 48-port managed switch provides classroom connectivity through Cat6 cabling an
 An OM3 duplex multimode fiber-optic backbone connects the telecommunications closet to the centralized core switch.
 
 ### 4.3 Second Floor
-
+![Second Floor](../Screenshots/01-Second-Floor.png)
 *A potentially unsafe link has been removed*
 
 The second floor follows the same general network distribution architecture as the first floor.
