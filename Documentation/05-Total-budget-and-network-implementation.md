@@ -106,7 +106,7 @@ The equipment room houses the Layer 3 core switch, firewall, server infrastructu
 The basement access switch provides network connections to 20 classrooms through structured Cat6 cabling.
 
 ### 4.2 First Floor
-
+![First Floor](../Screenshots/01-First-Floor.png)
 *A potentially unsafe link has been removed*
 
 The first floor contains a telecommunications closet responsible for distributing network connectivity to 20 classrooms.
